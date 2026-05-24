@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif ;
+}
+body{
+    height: 200vh;
+    background-color: red;
+}
+header{
+    position: sticky;
+    top: 0;
+    background-color: white;
+
+}
+ol{
+    list-style: none;
+}
+
+.div_header{
+    margin: 0 auto;
+    max-width: 1022px;
+}
+
+.header_2{
+    display:none
+}
+
+.logo_nave_texto{
+    height: 100%;
+    max-height: 37px;
+    max-width: 100%;
+    width:auto ;
+    margin-right: 20px;
+}
+.header_contenido{
+    display: flex;
+    padding: 16px;
+}
+/* Botones */
+.header_lista_1{
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    margin: 2px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 4px;
+
+}
+
+.header_lista_2{
+    display: flex;
+    flex-wrap: nowrap;
+    margin-left: auto;
+    gap: 20px;
+    padding-right: 16px;
+}
+
+.boton_beneficios{
+    display: inline-flex;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    min-width: 41px;
+    min-height: 41px;
+    margin-bottom: 4px;
+    align-items: center;
+    padding: 6px 24px;
+    margin: 0px 4px;
+    cursor: pointer;
+}
+
+.boton_cobros{
+    display: inline-flex;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    min-height: 41px;
+    min-width: 41px;
+    margin-bottom: 4px;
+    align-items: center;
+    padding: 6px 24px;
+    margin: 0px 4px;
+    cursor: pointer;
+}
+
+.boton_espnave{
+    display: inline-flex;
+    align-items: center;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    font-style: normal;
+    min-height: 41px;
+    min-height: 41px;
+    line-height: 1.5rem;
+    margin-bottom: 4px;
+    background-color: transparent;
+    border:1px solid #652bdf;
+    color: #652bdf;
+    padding: 6px 24px;
+    margin: 0px 4px;
+    cursor: pointer;
+}
+
+.boton_entnave{
+    display: inline-flex;
+    align-items: center;
+    background-color: #652bdf;
+    color: white;
+    border: 1px solid transparent;
+    font-size: 14px;
+    font-weight: 700;
+    font-style: normal;
+    border-radius: 50px;
+    line-height: 1.5rem;
+    min-height: 41px;
+    min-height: 41px;
+    margin-bottom: 4px;
+    padding: 6px 24px;
+    margin: 0px 4px;
+    cursor: pointer;
+}
+/*  */
+
+/* Efectos */
+.boton_entnave:hover{
+    background-color: #e4d7ff;
+    color: #360c72;
+    border: 1px solid ;
+    text-decoration: none;
+    transition: all .4s ease-in-out 0s;
+    vertical-align: middle;
+}
+
+.boton_espnave:hover{
+    background-color: #e4d7ff;
+    color: #360c72;
+    border: 1px solid;
+    transition: all .4s ease-in-out 0s;
+    vertical-align: middle;
+}
+
+.boton_beneficios:hover{
+    background-color: #e4d7ff;
+    color: #360c72;
+    transition: all .4s ease-in-out 0s;
+    vertical-align: middle;
+}
+
+.boton_cobros:hover{
+    background-color: #e4d7ff;
+    color: #360c72;
+    transition: all .4s ease-in-out 0s;
+    vertical-align: middle;
+}
+/*  */
+@media screen and (max-width: 800px) {
+    .header_principal{
+        display: none;
+    }
+    .header_2{
+        position: sticky;
+        display: flex;
+        justify-content: center;
+        top: 0;
+        background-color: white;
+        border: 1px solid white;
+        position: relative;
+    }
+    .contenido_h2{
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        min-height: 72px;
+    }
+    .icono{
+        position: absolute;
+        display: flex;
+        justify-content: center;
+        left: 24px;
+        width: 40px;
+
+    }
+    .boton_list{
+        border: none;
+        background-color: white;
+        font-size: 24px;
+        font-weight: 100;
+        font-style: normal;
+    }
+}
